@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets (never commit these)
+.env
+
+# Datasets (large, kept out of GitHub)
+datasets/raw/*
+datasets/processed/*
+!datasets/raw/.gitkeep
+!datasets/processed/.gitkeep
+
+# Frontend (used later)
+node_modules/
+
+# Editor and OS
+.vscode/
+.DS_Store
+Thumbs.db
