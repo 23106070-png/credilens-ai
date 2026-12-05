@@ -6,3 +6,4 @@ psycopg2-binary
 pydantic-settings
 pytest
 httpx
+argon2-cffi
