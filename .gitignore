@@ -21,3 +21,8 @@ node_modules/
 .vscode/
 .DS_Store
 Thumbs.db
+
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
