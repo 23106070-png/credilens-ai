@@ -7,3 +7,9 @@ pydantic-settings
 pytest
 httpx
 argon2-cffi
+pyjwt
+email-validator
+python-multipart
+pyjwt
+email-validator
+python-multipart
